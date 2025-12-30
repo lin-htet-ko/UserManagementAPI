@@ -1,0 +1,45 @@
+# Build and publish folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE and tooling
+.vscode/
+.idea/
+*.log
+
+# Configuration and secrets
+appsettings.*.json  # Optional: ignore environment-specific configs if sensitive
+secrets.json
+
+# ASP.NET Core runtime files
+*.db
+*.pdb
+*.cache
+*.pid
+
+# HTTP test files (optional)
+*.http
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+
+# Dependency folders
+packages/
+node_modules/
+
+# Others
+*.swp
+*.bak
+*.tmp
